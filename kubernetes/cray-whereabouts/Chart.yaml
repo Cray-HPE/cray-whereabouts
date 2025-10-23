@@ -24,7 +24,7 @@
 apiVersion: v2
 version: 0.0.1
 name: cray-whereabouts
-description: Resources to allow access to the Cilium Hubble UI
+description: Deploy the whereabouts CNI plugin Helm chart
 keywords:
   - multus
   - whereabouts
@@ -37,6 +37,6 @@ dependencies:
   - name: whereabouts-chart
     version: 0.9.2
     repository: oci://ghcr.io/k8snetworkplumbingwg
-appVersion: 0.0.1
+appVersion: 0.9.2
 annotations:
   artifacthub.io/license: MIT
